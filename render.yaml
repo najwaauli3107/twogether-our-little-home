@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: twogether-our-little-home
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
